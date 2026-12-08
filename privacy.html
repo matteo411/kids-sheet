@@ -8,11 +8,15 @@
 <h1>kids-sheet privacy policy</h1>
 <p>kids-sheet is a personal tool used only by its owner, on the owner's own computer.</p>
 <h2>What it accesses</h2>
-<p>It uses the Gmail API with the read-only scope (<code>gmail.readonly</code>) to find one email the owner sends to themself each weekday, and reads the text of that email.</p>
+<ul>
+<li><strong>Gmail, read-only</strong> (<code>gmail.readonly</code>): it looks for one email the owner sends to themself each weekday and reads its text.</li>
+<li><strong>Google Calendar, read-only</strong> (<code>calendar.readonly</code>): it reads the day's events (and the weekend's, on Fridays) from calendars the owner has chosen.</li>
+<li><strong>Weather</strong>: it downloads the public forecast for one fixed, approximate location from the US National Weather Service. No personal data is sent.</li>
+</ul>
 <h2>What it does with it</h2>
-<p>It turns that text into a printable page and sends it to the owner's home printer. It keeps a list of message IDs it has printed, so nothing prints twice, and a short run log. All of this stays on the owner's computer.</p>
+<p>It prints a page using that email's text and the titles and times of only those calendar events whose titles match the owner's own keywords. Other events, and event descriptions, links and guest lists, are never used. It keeps a list of what it has printed, so nothing prints twice, and a short run log. All of this stays on the owner's computer.</p>
 <h2>What it does not do</h2>
-<p>It does not send, change or delete email. It does not share, sell or upload any data to anyone, and it does not use Gmail data for advertising or to train AI models. Its use of data from Google APIs follows the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<p>It does not send, change or delete email or calendar events. It does not share, sell or upload any data to anyone, and it does not use Gmail data for advertising or to train AI models. Its use of data from Google APIs follows the Google API Services User Data Policy, including the Limited Use requirements.</p>
 <h2>Removing access</h2>
 <p>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 <h2>Contact</h2>
